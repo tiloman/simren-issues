@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.2.136 - 2026-12-03
+- **FIX**: Running bookings can be extended again in the edit dialog
+
 ## v1.2.135 - 2026-12-03
 - **IMPROVEMENT**: When handing out resources, items can now also be found by inventory or serial number, e.g. with a barcode scanner
 
