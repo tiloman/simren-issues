@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.0.5 - 2026-12-08
+- **IMPROVEMENT**: Adding a resource to a booking is much faster for teams with many resources
+- **IMPROVEMENT**: The booking list shows the newest bookings first, the hand-out list the booking that starts next
+- **IMPROVEMENT**: New design: resource images on a white background and in the familiar wide format
+
 ## v2.0.0 - 2026-12-08
 - **FEATURE**: A completely new design for simren: clearer, more consistent and much easier to use on the phone. It can be switched on as an optional early preview in your settings and switched back at any time
 
