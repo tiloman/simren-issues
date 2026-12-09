@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.0.8 - 2026-12-09
+- **FIX**: New design: a resource added to a running booking can be handed out again right from the booking, also for bookings of your own
+- **IMPROVEMENT**: New design: "Edit" of a booking moved from the period card into the ⋯ menu, since it changes more than the period
+
 ## v2.0.7 - 2026-12-09
 - **FIX**: In the new design, bookings can be duplicated again: from the booking list and from the menu of a booking
 - **IMPROVEMENT**: New design: the site filters on the dashboard show the colour of their site again, and the selected site has a cross to remove the filter
