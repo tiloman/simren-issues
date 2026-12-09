@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.0.9 - 2026-12-09
+- **IMPROVEMENT**: Direct bookings now have a pickup location: choose it in the form (the default location is preselected), so they only show up at their own location on the dashboard
+
 ## v2.0.8 - 2026-12-09
 - **FIX**: New design: a resource added to a running booking can be handed out again right from the booking, also for bookings of your own
 - **IMPROVEMENT**: New design: "Edit" of a booking moved from the period card into the ⋯ menu, since it changes more than the period
