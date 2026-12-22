@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.0.15 - 2026-12-22
+- **IMPROVEMENT**: Security and stability updates
+
 ## v2.0.14 - 2026-12-22
 - **FIX**: Admins receive the email about new registrations again
 
