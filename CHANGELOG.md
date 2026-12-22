@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.0.17 - 2026-12-22
+- **IMPROVEMENT**: Password managers and autofill recognise the fields when signing up in the new design
+
 ## v2.0.15 - 2026-12-22
 - **IMPROVEMENT**: Security and stability updates
 
