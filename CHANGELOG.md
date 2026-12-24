@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.0.21 - 2026-12-24
+- **SECURITY**: Updated the image-processing library to close several known vulnerabilities
+
 ## v2.0.20 - 2026-12-24
 - **SECURITY**: Closed a weakness in the notifications area that could be misused to look up internal data
 
@@ -435,7 +438,6 @@
 
 ## v1.1.16 - 2025-02-26
 - **FIX**: In some cases it was possible that multiple mails were sent after setting an item to inactive (https://github.com/tiloman/simren-issues/issues/173)
-
 
 ## v1.1.15 - 2025-02-25
 - **FIX**: Fixed an issue where a user could not be destroyed due to associations with the new comment model
