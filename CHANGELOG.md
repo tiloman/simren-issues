@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.0.25 - 2026-12-24
+- **FIX**: Resource, room and item images are shown again
+
+## v2.0.24 - 2026-12-24
+- **SECURITY**: Single sign-on login details are no longer written to the server logs
+
+## v2.0.23 - 2026-12-24
+- **SECURITY**: Hardened a university single sign-on to reject logins whose assertion is not signed by the login provider
+
+## v2.0.22 - 2026-12-24
+- **SECURITY**: Updated several bundled components to close known security vulnerabilities
+
 ## v2.0.21 - 2026-12-24
 - **SECURITY**: Updated the image-processing library to close several known vulnerabilities
 
