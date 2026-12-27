@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.0.30 - 2026-12-27
+- **SECURITY**: Updated several bundled build-time components to close known vulnerabilities
+
 ## v2.0.29 - 2026-12-27
 - **SECURITY**: Updated the web server to a newer version that closes a denial-of-service vulnerability
 
