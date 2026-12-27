@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.0.31 - 2026-12-27
+- **SECURITY**: Updated the login framework to a newer version that closes an open-redirect and an email-change issue
+
 ## v2.0.30 - 2026-12-27
 - **SECURITY**: Updated several bundled build-time components to close known vulnerabilities
 
