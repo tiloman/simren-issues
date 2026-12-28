@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.0.34 - 2026-12-28
+- **FIX**: Simren opens on the start page when launched from the home screen
+
 ## v2.0.31 - 2026-12-28
 - **SECURITY**: Updated the login framework to a newer version that closes an open-redirect and an email-change issue
 
